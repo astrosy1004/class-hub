@@ -1,0 +1,230 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>2026.12.24.(목) 장 분석 리포트</title>
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<style>
+:root{--bg:#f3f4f7;--card:#fff;--text:#1d2230;--sub:#667085;--line:#e6e8ee;--accent:#3b5bdb;--soft:#eef2ff;--up:#e03131;--dn:#1c7ed6;--note:#fff4e6;--ma:#f08c00}
+[data-theme="dark"]{--bg:#12151c;--card:#1b1f29;--text:#e8eaf0;--sub:#9aa3b5;--line:#2c3240;--accent:#7c95ff;--soft:#252c45;--up:#ff6b6b;--dn:#4dabf7;--note:#3a2f1f;--ma:#ffa94d}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font-family:'Pretendard Variable',Pretendard,-apple-system,BlinkMacSystemFont,'Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR',sans-serif;line-height:1.6;font-size:15px}
+.wrap{max-width:820px;margin:0 auto;padding:0 16px}
+header.top{background:var(--card);border-bottom:1px solid var(--line);padding:20px 0 14px}
+.date{color:var(--sub);font-size:13px}
+h1{font-size:24px;margin:2px 0 6px}
+.lead{margin:0;color:var(--sub);font-size:14px}
+.theme{float:right;border:1px solid var(--line);background:var(--bg);color:var(--text);border-radius:999px;width:38px;height:38px;cursor:pointer;font-size:17px}
+nav.toc{display:flex;gap:6px;overflow-x:auto;padding:10px 0 2px;scrollbar-width:none}
+nav.toc a{white-space:nowrap;font-size:13px;color:var(--accent);background:var(--soft);padding:5px 10px;border-radius:999px;text-decoration:none;font-weight:600}
+h2{font-size:19px;margin:30px 0 4px;padding-top:8px}
+h2 small{display:block;font-size:13px;color:var(--sub);font-weight:400;margin-top:2px}
+h3.sub{font-size:15px;margin:14px 0 6px}
+.guide{background:var(--note);border-radius:10px;padding:10px 12px;font-size:14px;margin:8px 0 12px}
+.kpi{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:8px;margin:14px 0 6px}
+.kpi div{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:10px 12px}
+.kpi b{display:block;font-size:18px}
+.kpi span{font-size:12px;color:var(--sub)}
+.kpi span.up{color:var(--up)}.kpi span.dn{color:var(--dn)}
+.key{background:var(--soft);border:2px solid var(--accent);border-radius:16px;padding:16px 18px;margin:16px 0 8px}
+.key h2{margin:0 0 6px;padding:0;font-size:18px}
+.key ol{margin:0;padding-left:22px}
+.key ol li{font-size:16px;font-weight:700;margin:5px 0;line-height:1.5}
+.key-sub{border-top:1px dashed var(--accent);margin-top:12px;padding-top:10px}
+.key-sub h3{margin:0 0 6px;font-size:15px}
+.trend{margin:0 0 8px;font-size:14.5px}
+.rk{font-size:13.5px;margin:6px 0;line-height:2}
+.rk b{margin-right:6px}
+.rt,.rs{display:inline-block;background:var(--card);border:1px solid var(--line);border-radius:999px;padding:1px 10px;margin:0 4px 0 0;white-space:nowrap}
+.rt i,.rs i{font-style:normal;color:var(--accent);font-weight:700}
+.rs small{color:var(--sub)}
+.sheet-link{display:inline-block;background:var(--accent);color:#fff;font-weight:700;text-decoration:none;border-radius:10px;padding:9px 14px;font-size:14px}
+.flow{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 14px;font-size:14px}
+.blk{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 16px;margin:10px 0}
+.blk h3{margin:0 0 6px;font-size:16px}
+.tags{margin:0 0 8px}
+.tags span{display:inline-block;font-size:12.5px;color:var(--accent);background:var(--soft);border-radius:999px;padding:2px 9px;margin:0 5px 5px 0;font-weight:600}
+.it{border-top:1px dashed var(--line);padding:8px 0 2px}
+.it:first-of-type{border-top:0}
+.it p{margin:4px 0;font-size:14.5px}
+.chips{display:flex;flex-wrap:wrap;gap:5px}
+.chip{font-size:13.5px;background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:2px 8px;white-space:nowrap}
+.chip .cp{font-weight:600;margin-right:3px;font-variant-numeric:tabular-nums}
+.cc-p{font-size:12px;color:var(--sub);margin-top:1px}
+.cc-p b{color:var(--text);font-variant-numeric:tabular-nums}
+.up{color:var(--up);font-weight:700}.dn{color:var(--dn);font-weight:700}.flat,.muted{color:var(--sub)}
+.issue{background:var(--card);border-left:4px solid var(--accent);border-radius:10px;padding:12px 14px;margin:10px 0}
+.issue h3{margin:0 0 4px;font-size:16px}
+.issue p{margin:4px 0;font-size:14.5px}
+table{width:100%;border-collapse:collapse;background:var(--card);font-size:14px}
+th,td{padding:8px 10px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+th{font-size:12.5px;color:var(--sub);font-weight:600;background:var(--bg)}
+td.num,th.num{text-align:right;white-space:nowrap}
+td:first-child b{white-space:nowrap}
+.mkt{font-size:11px;color:var(--sub)}
+.tablewrap{overflow-x:auto;border:1px solid var(--line);border-radius:12px}
+.grid3{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:10px}
+.grid3 .mini{border:1px solid var(--line);border-radius:12px}
+.sched{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:6px 14px}
+.sched dt{font-weight:800;margin-top:10px}
+.sched dd{margin:2px 0 8px 0;font-size:14.5px}
+.star{color:var(--up);font-weight:700}
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(170px,1fr));gap:8px;margin:8px 0}
+.cc{display:block;color:inherit;text-decoration:none;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:8px 10px}
+.cc:hover{border-color:var(--accent)}
+.cc-h{display:flex;justify-content:space-between;font-size:13.5px;gap:6px}
+.cc-n{font-size:12px;color:var(--sub);margin-top:2px}
+.spark{width:100%;height:44px;display:block;margin-top:4px}
+.spark .px{fill:none;stroke:var(--accent);stroke-width:1.6}
+.spark .ma{fill:none;stroke:var(--ma);stroke-width:1.2;stroke-dasharray:3 2}
+.spark .dot{fill:var(--accent)}
+.legend{font-size:12px;color:var(--sub)}
+.legend i{display:inline-block;width:14px;height:2px;vertical-align:middle;margin:0 4px 0 8px}
+ul.hl{margin:0;padding-left:18px}
+ul.hl li{margin:3px 0;font-size:14px}
+ul.hl a{color:var(--text);text-decoration:none}
+ul.hl a:hover{color:var(--accent);text-decoration:underline}
+.src{color:var(--sub);font-size:12px}
+.ref{font-size:11px;color:var(--accent);text-decoration:none;margin-left:3px;vertical-align:super}
+.cb{display:inline-block;font-size:11px;font-weight:700;border-radius:999px;padding:1px 7px;margin-left:4px;white-space:nowrap;vertical-align:1px}
+.b-direct,.fu-c{background:rgba(47,158,68,.16);color:#2f9e44}
+.b-inf,.fu-w{background:rgba(240,140,0,.16);color:#e67700}
+.b-unk,.fu-u{background:rgba(134,142,150,.2);color:var(--sub)}
+.fu-r{background:rgba(59,91,219,.16);color:var(--accent)}
+ul.fu{margin:0;padding-left:0;list-style:none}
+ul.fu li{margin:8px 0;font-size:14px;line-height:1.6}
+.study{background:var(--card);border:2px solid var(--accent);border-radius:14px;padding:14px 16px;margin:10px 0}
+.study dt{font-weight:800;margin-top:8px}
+.study dd{margin:2px 0 0;font-size:14.5px}
+.study a{color:var(--accent);font-weight:700;text-decoration:none}
+footer{color:var(--sub);font-size:12px;padding:24px 0 36px;line-height:1.7}
+/* 가독성: Pretendard · 한글 단어 단위 줄바꿈 · 넉넉한 행간 */
+body{font-size:16px;line-height:1.75;letter-spacing:-.012em;word-break:keep-all;overflow-wrap:break-word;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+p,li,dd{text-wrap:pretty}
+h1{font-size:26px;line-height:1.35;letter-spacing:-.025em;font-weight:800}
+h2{font-size:21px;line-height:1.4;letter-spacing:-.02em;font-weight:800;margin-top:38px}
+h2 small{font-size:13.5px;line-height:1.6;letter-spacing:-.01em}
+h3{letter-spacing:-.015em}
+.lead{font-size:15.5px}
+.it p,.issue p,.trend,.sched dd{font-size:15.5px;line-height:1.8}
+.issue p{margin:6px 0}
+ul.hl li,ul.fu li{font-size:15px;line-height:1.7;margin:5px 0}
+table{font-size:14.5px}
+td{line-height:1.65}
+th,td{padding:10px 12px}
+.guide{font-size:14.5px;line-height:1.7}
+.chip{font-size:14px}
+.cc-n,.mkt{line-height:1.5}
+.num,.kpi b,.chip,.up,.dn,.flat,.cc-h span{font-variant-numeric:tabular-nums}
+.key ol li{font-size:17px;line-height:1.6}
+.wrap{padding:0 18px}
+.ic{width:1.1em;height:1.1em;vertical-align:-.2em;flex:none;stroke-width:2}
+h2 .ic,.key h2 .ic{color:var(--accent);width:1.05em;height:1.05em}
+h3 .ic,.guide .ic,.study b .ic{color:var(--accent)}
+.theme{display:inline-flex;align-items:center;justify-content:center;padding:0}
+.theme .ic{width:19px;height:19px;vertical-align:0}
+.sheet-link .ic{color:#fff}
+@media (max-width:480px){h1{font-size:23px}h2{font-size:19px}body{font-size:15.5px}}
+/* 휴대폰: 표를 가로로 밀지 않도록 종목마다 카드 한 장으로 쌓는다. */
+@media (max-width:640px){
+.tablewrap.stack{overflow:visible;border:0;border-radius:0}
+.stack table,.stack tbody{display:block;width:100%;background:transparent}
+.stack thead{display:none}
+.stack tr{display:grid;grid-template-columns:1fr auto;grid-template-areas:"name top" "a b" "why why";column-gap:12px;row-gap:6px;align-items:baseline;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 15px;margin:0 0 10px}
+.stack td{display:block;border:0;padding:0;text-align:left}
+.stack .c-name{grid-area:name;font-size:17px}
+.stack .c-name .mkt{display:inline;margin-left:7px}
+.stack .c-top{grid-area:top;text-align:right;font-size:17px;font-weight:700}
+.stack .c-a{grid-area:a}
+.stack .c-b{grid-area:b;text-align:right}
+.stack .c-a,.stack .c-b{font-size:14px;white-space:nowrap}
+.stack td[data-label]::before{content:attr(data-label) ' ';color:var(--sub);font-size:12.5px;font-weight:400;margin-right:3px}
+.stack .c-why{grid-area:why;border-top:1px dashed var(--line);padding-top:9px;margin-top:2px;font-size:15.5px;line-height:1.75}
+.stack .c-why:empty{display:none}
+}
+@media print{.theme,nav.toc{display:none}body{background:#fff}}
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <button class="theme" id="theme" type="button" aria-label="다크 모드 전환"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z" /></svg></button>
+  <div class="date">2026-12-25 아침 작성 · 2026-12-24 장 기준</div>
+  <h1>2026.12.24.(목) 장 분석 리포트</h1>
+  <p class="lead">시세·뉴스 데이터 정리</p>
+  <nav class="toc">
+    <a href="#recap">전일 시장 정리</a><a href="#issue">TODAY ISSUE</a><a href="#leaders">주도 종목</a><a href="#after">After market</a>
+    <a href="#week">주간 일정</a><a href="#check">일정 Check</a><a href="#chart">차트상 관심주</a><a href="#news">섹터별 뉴스</a><a href="#study">공부</a>
+  </nav>
+</div></header>
+<main class="wrap">
+  <section class="key"><h2><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 17v5" /><path d="M9 10.76a2 2 0 0 1-1.11 1.79l-1.78.9A2 2 0 0 0 5 15.24V16a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1v-.76a2 2 0 0 0-1.11-1.79l-1.78-.9A2 2 0 0 1 15 10.76V7a1 1 0 0 1 1-1 2 2 0 0 0 0-4H8a2 2 0 0 0 0 4 1 1 0 0 1 1 1z" /></svg> 오늘 꼭 알아야 할 3가지</h2><ol><li>코스피 +0.44%, 코스닥 -0.45%</li><li>거래대금 1위 맥쿼리인프라 -0.82% (종가 9,660원)</li></ol><div class="key-sub"><h3><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m17 2 4 4-4 4" /><path d="M3 11v-1a4 4 0 0 1 4-4h14" /><path d="m7 22-4-4 4-4" /><path d="M21 13v1a4 4 0 0 1-4 4H3" /></svg> 최근 10개 리포트에서 이어지는 흐름</h3><div class="rk"><b>반복되는 재료</b> <span class="rt">#투자경고 <i>9일</i></span><span class="rt">#휴머노이드 <i>6일</i></span><span class="rt">#보안주 <i>6일</i></span><span class="rt">#외국인 매도 <i>6일</i></span><span class="rt">#상한가 <i>5일</i></span><span class="rt">#외국인매도 <i>5일</i></span><span class="rt">#금리인상 <i>5일</i></span><span class="rt">#금리 인상 <i>5일</i></span><span class="rt">#거래정지 예고 <i>4일</i></span><span class="rt">#임상 결과 <i>3일</i></span></div><div class="rk"><b>계속 등장하는 종목</b> <span class="rs">맥쿼리인프라 <i>5일</i> <small>12-15 이후 <span class="up">+2.55%</span></small></span><span class="rs">동방메디컬 <i>5일</i> <small>12-15 이후 <span class="up">+1.15%</span></small></span><span class="rs">씨케이솔루션 <i>5일</i> <small>12-15 이후 <span class="dn">-2.86%</span></small></span><span class="rs">키움히어로제2호스팩 <i>5일</i> <small>12-15 이후 <span class="up">+0.31%</span></small></span></div></div></section>
+  <div class="kpi">
+    <div><span>코스피</span><b>5,246.43</b><span class="up">+0.44%</span></div>
+    <div><span>코스닥</span><b>737.23</b><span class="dn">-0.45%</span></div>
+    <div><span>원/달러 (해외 시세 기준)</span><b>1,333원</b><span class="dn">-0.25%</span></div>
+  </div>
+  <div class="flow"><b>수급(억원)</b> 코스피 외국인 <span class="dn">-3,987억</span> · 기관 <span class="up">+1조5,421억</span> · 개인 <span class="dn">-1조1,889억</span><br>코스닥 외국인 <span class="up">+388억</span> · 기관 <span class="dn">-494억</span> · 개인 <span class="up">+529억</span><br><b>등락 종목 수</b> 코스피 상승 368(상한 0) · 하락 490(하한 0) · 코스닥 상승 728(상한 2) · 하락 919(하한 0)</div>
+  
+
+  <h2 id="recap">전일 시장 정리<small>섹터별로 "무엇이 움직였고, 왜 움직였나". 종목 옆 숫자는 당일 종가와 등락률입니다.</small></h2>
+  <div class="guide"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 14c.2-1 .7-1.7 1.5-2.5 1-.9 1.5-2.2 1.5-3.5A6 6 0 0 0 6 8c0 1 .2 2.2 1.5 3.5.7.7 1.3 1.5 1.5 2.5" /><path d="M9 18h6" /><path d="M10 22h4" /></svg> <b>읽는 법</b> — 주가를 움직인 재료는 하루로 끝나지 않고 반복됩니다. 해시태그를 기억해 두면 같은 뉴스가 다시 나올 때 어떤 종목이 움직일지 먼저 떠올릴 수 있습니다.</div>
+  <section class="blk"><h3>상승 상위</h3><div class="chips"></div></section><section class="blk"><h3>하락 상위</h3><div class="chips"></div></section>
+
+  <h2 id="issue">TODAY ISSUE<small>시간이 없다면 이 부분만이라도</small></h2>
+  <p class="muted">AI 해설을 만들지 못한 날입니다. 아래 데이터를 참고하세요.</p>
+
+  
+
+  <h2 id="leaders">전일 시장 주도 종목<small>거래대금이 큰 종목이 그날 시장의 주인공입니다.</small></h2>
+  <div class="tablewrap stack"><table><thead><tr><th>종목</th><th class="num">종가(원)</th><th class="num">등락률</th><th>이유</th></tr></thead><tbody><tr><td class="c-name"><b>맥쿼리인프라</b><div class="mkt">KOSPI</div></td><td class="num c-a" data-label="종가">9,660</td><td class="num c-top"><span class="dn">-0.82%</span></td><td class="c-why"></td></tr><tr><td class="c-name"><b>동방메디컬</b><div class="mkt">KOSDAQ</div></td><td class="num c-a" data-label="종가">7,020</td><td class="num c-top"><span class="flat">0.00%</span></td><td class="c-why"></td></tr><tr><td class="c-name"><b>씨케이솔루션</b><div class="mkt">KOSPI</div></td><td class="num c-a" data-label="종가">1,631</td><td class="num c-top"><span class="dn">-0.55%</span></td><td class="c-why"></td></tr><tr><td class="c-name"><b>키움히어로제2호스팩</b><div class="mkt">KOSDAQ</div></td><td class="num c-a" data-label="종가">1,961</td><td class="num c-top"><span class="up">+0.15%</span></td><td class="c-why"></td></tr></tbody></table></div>
+
+  <h2 id="after">After market &amp; 해외 시장<small>장 마감 뒤 움직임 — 다음 거래일 시초가의 단서</small></h2>
+  
+  <h3 class="sub">해외 시장</h3>
+  <div class="grid3"><table class="mini"><tbody><tr><td>나스닥<div class="mkt">12-24</div></td><td class="num">25,187.15</td><td class="num"><span class="up">+0.63%</span></td></tr><tr><td>S&amp;P500<div class="mkt">12-24</div></td><td class="num">7,430.93</td><td class="num"><span class="up">+0.71%</span></td></tr><tr><td>다우<div class="mkt">12-24</div></td><td class="num">50,539.15</td><td class="num"><span class="up">+0.86%</span></td></tr><tr><td>필라델피아 반도체<div class="mkt">12-24</div></td><td class="num">9,743.25</td><td class="num"><span class="dn">-0.90%</span></td></tr><tr><td>VIX(공포지수)<div class="mkt">12-24</div></td><td class="num">14.82</td><td class="num"><span class="dn">-5.48%</span></td></tr></tbody></table><table class="mini"><tbody><tr><td>엔비디아<div class="mkt">12-24</div></td><td class="num">$141.83</td><td class="num"><span class="up">+0.72%</span></td></tr><tr><td>AMD<div class="mkt">12-24</div></td><td class="num">$481.1</td><td class="num"><span class="dn">-1.34%</span></td></tr><tr><td>마이크론<div class="mkt">12-24</div></td><td class="num">$760.19</td><td class="num"><span class="dn">-1.41%</span></td></tr><tr><td>TSMC ADR<div class="mkt">12-24</div></td><td class="num">$348.11</td><td class="num"><span class="dn">-0.50%</span></td></tr><tr><td>테슬라<div class="mkt">12-24</div></td><td class="num">$393.52</td><td class="num"><span class="dn">-0.13%</span></td></tr></tbody></table><table class="mini"><tbody><tr><td>닛케이<div class="mkt">12-23</div></td><td class="num">60,196.63</td><td class="num"><span class="dn">-1.34%</span></td></tr><tr><td>대만 가권<div class="mkt">12-23</div></td><td class="num">37,271.13</td><td class="num"><span class="dn">-3.61%</span></td></tr><tr><td>상하이종합<div class="mkt">12-23</div></td><td class="num">3,578.63</td><td class="num"><span class="dn">-0.68%</span></td></tr></tbody></table><table class="mini"><tbody><tr><td>원/달러<div class="mkt">12-24</div></td><td class="num">1,333.01원</td><td class="num"><span class="dn">-0.25%</span></td></tr><tr><td>WTI 유가<div class="mkt">12-24</div></td><td class="num">$80.93</td><td class="num"><span class="dn">-0.44%</span></td></tr><tr><td>금 선물<div class="mkt">12-24</div></td><td class="num">$3,646.7</td><td class="num"><span class="up">+0.78%</span></td></tr><tr><td>비트코인<div class="mkt">12-24</div></td><td class="num">$48,443.34</td><td class="num"><span class="up">+3.07%</span></td></tr><tr><td>美 10년물 금리<div class="mkt">12-24</div></td><td class="num">5.03%</td><td class="num"><span class="flat">0.00%p</span></td></tr></tbody></table></div>
+  
+
+  <h2 id="week">주간 일정<small><span class="star">★</span> 표시는 시장 전체에 영향이 큰 일정 (뉴스에서 확인된 일정만)</small></h2>
+  <p class="muted">확인된 일정이 없습니다.</p>
+
+  <h2 id="check">테마·개별 일정 Check<small>재료가 "살아 있는지" 계속 추적할 이슈</small></h2>
+  
+
+  <h2 id="chart">차트상 관심주<small>매매 추천이 아니라 공부용 관찰 목록입니다.</small></h2>
+  <div class="guide"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21.3 15.3a2.4 2.4 0 0 1 0 3.4l-2.6 2.6a2.4 2.4 0 0 1-3.4 0L2.7 8.7a2.41 2.41 0 0 1 0-3.4l2.6-2.6a2.41 2.41 0 0 1 3.4 0Z" /><path d="m14.5 12.5 2-2" /><path d="m11.5 9.5 2-2" /><path d="m8.5 6.5 2-2" /><path d="m17.5 15.5 2-2" /></svg> <b>선정 기준</b> — 상승봉: 양봉 +5% 이상, 거래대금 코스피 500억·코스닥 150억 이상 · 이평선 구간: 최근 큰 양봉(+10%) 뒤 종가가 이평선 ±3% 안 · 급락: -15% 이하, 거래대금 100억 이상<br><span class="legend">차트 = 최근 40거래일<i style="background:var(--accent)"></i>종가<i style="background:var(--ma)"></i>20일선</span></div>
+  <div class="blk"><h3><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 7v14" /><path d="M3 18a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h5a4 4 0 0 1 4 4 4 4 0 0 1 4-4h5a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1h-6a3 3 0 0 0-3 3 3 3 0 0 0-3-3z" /></svg> 미니 차트 읽는 법</h3>
+  <p style="margin:0 0 6px;font-size:14.5px">이 코너는 사라고 고른 목록이 아니라, 크게 오른 종목이 그 뒤 며칠·몇 주 동안 어떻게 움직이는지 관찰하는 <b>공부 일지</b>입니다. 늘 두 가지를 함께 물어보세요 — <b>① 재료가 아직 살아 있나?</b> (오르게 한 뉴스가 계속 나오나) <b>② 가격이 어디서 버티나?</b> (어느 이동평균선에서 멈추나)</p>
+  <ul class="hl">
+    <li><b>파란 실선</b> 최근 40거래일 종가 · <b>주황 점선</b> 20일 이동평균선(최근 한 달 평균 가격) · <b>끝의 점</b> 리포트 날짜 종가</li>
+    <li><b>위치</b> — 점이 20일선 위면 최근 한 달 산 사람들이 대체로 수익, 아래면 대체로 손실 상태</li>
+    <li><b>기울기</b> — 20일선이 올라가면 상승 추세, 내려가면 하락 추세</li>
+    <li><b>거리(이격)</b> — "20일선 대비 +50%"처럼 평균에서 너무 멀면 단기 과열 신호</li>
+    <li><b>그룹</b> — 0일차(큰 양봉 당일) → 1·2일차(다음 날 버텼나) → 5~8·15·33~45·120일선(조정 때 어느 평균선에서 멈추나) 순서로 같은 종목을 따라가 보세요</li>
+  </ul>
+  <p class="muted" style="margin:6px 0 0;font-size:13px">미니 차트에는 캔들·거래량이 없으니 궁금한 종목은 증권 앱 일봉 차트로 함께 확인하세요. 이평선 지지는 "그런 경향"일 뿐 규칙이 아니며, 시장 전체가 급락하는 날엔 대부분 무너집니다.</p>
+  <p style="margin:10px 0 0"><a class="sheet-link" href="https://astrosy1004.github.io/class-hub/stock-morning/chart.html" target="_blank" rel="noopener"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="22 7 13.5 15.5 8.5 10.5 2 17" /><polyline points="16 7 22 7 22 13" /></svg> 차트 공부 시트로 차근차근 배우기 →</a></p>
+</div>
+  
+  
+
+  <h2 id="news">섹터별 뉴스<small>제목을 누르면 원문 기사로 이동합니다.</small></h2>
+  <section class="blk"><h3>시장</h3><ul class="hl"><li><a href="https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBQT09uaW5kSGo0OFJSTkdReUd1S0hyZkZwM2ZVNzFTNkxOVDBBcDZxSzU0dllnRTJETk5ITXNQcFN0TVFobmJpRExzZ0pvUmtobFpiZVh3YU4zajNsa3kwaW91Y1dUa0E?oc=5" target="_blank" rel="noopener">반도체 투자심리 개선…코스피, 5,246에 장마감</a> <span class="src">연합뉴스TV</span></li><li><a href="https://news.google.com/rss/articles/CBMiW0FVX3lxTE9YcjlUOHdaUkhhWWg5WmN0Nmt3cjJ1amxJc0lwWTJydGIyeWlMR1JMY2YwcmxRT29XTThWUUpoeHJoWXpVbXQ0MkRMSDRIV1VROXA4WkxYaW5pVTjSAWBBVV95cUxNeE5IMmsySTBkeWlYZXR1cG53Wll3NXZ6UXBTQVRuZ3lyUEx4aU1XbXM3YV9BTDlxTUxVbFNXOEYtV2pTUDVnUDlVLUFneXlfemlHWEYyQ3I3TUlhamMwWXQ?oc=5" target="_blank" rel="noopener">코스피, 성탄연휴 앞두고 0.4% 상승 마감…코스닥은 하락</a> <span class="src">연합뉴스</span></li><li><a href="https://news.google.com/rss/articles/CBMidkFVX3lxTE56bm8xQzJZakRRUzhEUTZPQVBBZGxSY0dkT1lZOVZRT25Yak5MRXlRSG5TelFVRG8yTHVEc0I3QjVaZlVLMEpCa2VPVW5sYmQ2RVdmQXFGNUM3d1YzR0k3UEM1aUxHLUd2MFliOVAzT2ROa0hpLVHSAXZBVV95cUxOSjhmcVY0dlRQdnpSOHRMb2ZoLVBWSzZ3T2xCRDJvUEVLZ0t6R2MxZG1ZSTIwb1BpVWZPcG1TLTY3T2k3NG9aTTRmTDFRcWtsUGgzZWwzMC05amtHQzF6WFB1X3RQVU5jUE9vcHZQN3FyQWY3WnZB?oc=5" target="_blank" rel="noopener">코스피, 기관 매수세에 소폭 상승 마감‥코스닥은 하락</a> <span class="src">MBC 뉴스</span></li><li><a href="https://news.google.com/rss/articles/CBMicEFVX3lxTE1zNXV6WU1PYnB4NEVRY1dxUmxhY0N5T25YTnlBWUo5ZU1ESzdfMWhRdGZaVlpqeFhueW0xenJqYmQ3cjI4dkUzUTFNZktZa0ZNdVhFX0NCZEZtMGpvWDlsYUlFREdGYVFXNThIejJYdlA?oc=5" target="_blank" rel="noopener">[증시-마감] 코스피, 0.44% 상승한 5,246.43 마감…미래대응기금 호재</a> <span class="src">연합인포맥스</span></li><li><a href="https://news.google.com/rss/articles/CBMickFVX3lxTE1pUjBXc2IwX0ZFakdzN1RSQmd0NXF4dC1vRlFBUGg0M21hNnVKcUhtNy1jTGxPekYtSUQ3MmE2YkhVQjdNYkFMY09FSlhCVS1McmZLMW9YdGVzTzhHVzFYRm12a2ZHWmFZYzMwZEIxX0ViQQ?oc=5" target="_blank" rel="noopener">[마감시황] 코스피, 기관 매수에 0.44% 상승...코스닥은 0.45% 하락</a> <span class="src">한양경제</span></li><li><a href="https://news.google.com/rss/articles/CBMiUkFVX3lxTE9yYmd1bGdaZU5GSG1CS0NOZWswbmkwVl95UXlnRnliWVFzdTlkVkJRZC1qSHFaWlNvOWttbDZUZ2JVdVdnTG5VRWRSVW5hWjhJbXc?oc=5" target="_blank" rel="noopener">코스피, 크리스마스 연휴 앞두고 소폭 상승 마감…코스닥은 하락</a> <span class="src">더나은미래</span></li></ul></section><section class="blk"><h3>해외</h3><ul class="hl"><li><a href="https://news.google.com/rss/articles/CBMiW0FVX3lxTFBUMlF3MjJiZUxqc2JDMmZoRnJkejJqRVEtNmRzX3BkQWF5ZW5IRGxFbzNod1M3RG5sWlliMDFPN21CMUJkamNEenVxcW40UXQybkl4eFR1NkFsekXSAWBBVV95cUxNeEY0aE5LcXc5RGpDck4wREhlSnFGb3Axdk9ENEd3cFRST1RzUnpRQjFkZHN2alhhTEVDVURDZC1kT1FiRldoMG5HX3h3RnJ6c0htRm9DcWNLd3pwbGlRYm4?oc=5" target="_blank" rel="noopener">뉴욕증시, 일제히 상승 마감…'산타랠리' 기대감(종합)</a> <span class="src">연합뉴스</span></li><li><a href="https://news.google.com/rss/articles/CBMiW0FVX3lxTFA1WTBxb3BqbTZrNHlOeE1IeS1rbHlXbnItT05BWkpzQ1NGNkxvVUQ3LUxGaElWVGpVb2hxdng5eWtXaTNVTGlMOTNfT211Y1JDM3FMWTY3SFNUQ1k?oc=5" target="_blank" rel="noopener">뉴욕증시, ‘산타랠리’ 기대감 속 일제히 상승 마감</a> <span class="src">KBS 뉴스</span></li><li><a href="https://news.google.com/rss/articles/CBMic0FVX3lxTE9zT3BXZTFqMHFOelBYdHhLY09Lakl3LWtsQVU3bUNCQk8tY01BMFNiYXVqSjZsa216a0h5djRwZGRsTGFiak1vWVljVTYzNTQ0Tkt5WFB1bW5SLTV5eFVVTjh4MktYN0dLNXR5N245Y3pHdXfSAWZBVV95cUxOdV9EUFBnSm1BbGJDazVfUmVPbm0zakVTczlWN3l4WnBhSm9xNF9hakxTTDk2WWRUTVZiY0hPWk9ESER6SXhjam44RGU0Z09Od19IME45MmFFbEdMMnBabzNaTm4tRXc?oc=5" target="_blank" rel="noopener">뉴욕증시, 미중 무역 휴전 연장에 상승 마감…‘산타랠리’ 기대감</a> <span class="src">동아일보</span></li><li><a href="https://news.google.com/rss/articles/CBMiW0FVX3lxTE1ZVjhGZHpHZWxGeXppVlpudnQydkxWd2lpdm5qdVBmc1JvTHliaVBkbFVyUERNU0p1a09maDRCbHRfUmtlTFlPX3AzOWVOUUF5SWFuTlQtZjk1UjjSAWBBVV95cUxQdnQxaFF6WFB4OUppb1d4cDY1Rjc4MC05bzBWN0hJVzNoZVgtOHlJN0UxUTdtbWZxTExmSjI0VThWTUt1dUd0eVJaT19wUTNiT2FSaHZuT2h0dGlEWTF4VVo?oc=5" target="_blank" rel="noopener">뉴욕증시, 일제히 상승 마감…'산타랠리' 기대감</a> <span class="src">연합뉴스</span></li><li><a href="https://news.google.com/rss/articles/CBMihgFBVV95cUxPY2RxQkZPYWFjcnduc1ctcUJ0U21ScUtEeURoTkE3V0FweVZMVjNrSUNKYUQybU41U0psa2JtVEhIalZuODVSZWVPQXNlU0ppaTBjWXppNHpwZUhvT0xSeGpVRU90cE9MMXNlOGQ1ZWpIb2RUbWJvWjdxazAxQ2ROUkcxUUdwZw?oc=5" target="_blank" rel="noopener">뉴욕증시, '산타 랠리' 기대감 속 일제히 상승 마감</a> <span class="src">news.sbs.co.kr</span></li><li><a href="https://news.google.com/rss/articles/CBMiXEFVX3lxTFAyQmcwcGdtRUhOUWw1UWM0WS1jSmYxZjBOSmo4WEN5aTF5RjNzdHpqZHRhTlp2cTR5SG1pOUlPX1FpYnpaZ2NDcjdubUh4Ym5kV1g1U052cEN4dFBD?oc=5" target="_blank" rel="noopener">뉴욕증시, 산타랠리 첫날 상승 마감…미중 무역휴전 연장에 투자심리 회복</a> <span class="src">뉴스핌</span></li></ul></section><section class="blk"><h3>정책</h3><ul class="hl"><li><a href="https://news.google.com/rss/articles/CBMickFVX3lxTE5fQWROSDRCVEFvTTBuWlJrSUNqdDFVWHZweUJIdEFtYnVhU194R1lzaFZjdzA0YnJUa0dyUWlsRk8wbDBPUVJMOXF2MWNFQjNUblM3bzdPSHFBQng1bGhXU1Q0cWh0UjdfTTFiYzBicGxqdw?oc=5" target="_blank" rel="noopener">[이재명 경제학④] 부동산 불패 신화와의 전쟁…돈의 흐름은 바뀌었나</a> <span class="src">KB Think</span></li><li><a href="https://news.google.com/rss/articles/CBMiUkFVX3lxTE5VTnpvLTVRUXdIVnAyYTM5LVFZWVFDQWJBRXh2MzNJTlZYS0doYWpxUXB3LXlzTHVCVE51VGFibklaRXQ2aXFHY2EyY25RYmdzekE?oc=5" target="_blank" rel="noopener">李대통령, '집값 띄우기·기획부동산' 불법행위 대응 상황 점검</a> <span class="src">매일경제 마켓</span></li><li><a href="https://news.google.com/rss/articles/CBMic0FVX3lxTE43Nk5rbWxTTW14UGZSYTBSYjJ4T3Ntbk1kY3FMTnYwTmJDLVg2QW1LSDAzTC1HMmMzTTl2TW1TRGxUMk9MN1dyelJ6aktiZ0UybldIMkNYSnhOTjd4cXBCYlBVVjlMVk5SLVRkYkJoNzJGMk3SAXdBVV95cUxQVVBHbEZwWk5CYk5keGVSQ2hsYl9VamgzQWEteGRWR1hSUnREWUxzWmhuQXdEM1JQWE5xQTFzWkh2a0gzREZFQkJINldkQ08wbkxoamZSMEtaeXEyTEJzanp5S3N0M2l4LXphWjJoTnQ0enAtNEpWZw?oc=5" target="_blank" rel="noopener">소비심리 석달째 후퇴…‘매출 0원’ 사업자도 36만명 육박</a> <span class="src">스트레이트뉴스</span></li><li><a href="https://news.google.com/rss/articles/CBMiWEFVX3lxTE9BbHUwV2x4SWdnd3lkc2F3NDdsZmNyM0IyMDZ2d0JuTHptaVNIcFk4bzBaVklUZlZrX04xaTFlNnY4TzJFRExIa293SXNoMmtlT0ZLbnFOUkLSAVhBVV95cUxPQWx1MFdseElnZ3d5ZHNhdzQ3bGZjcjNCMjA2dndCbkx6bWlTSHBZOG8wWlZJVGZWa19OMWkxZTZ2OE8yRURMSGtvd0lzaDJrZU9GS25xTlJC?oc=5" target="_blank" rel="noopener">李대통령, 투기 대책회의 주재…부동산감독원 설립 논의</a> <span class="src">SBS Biz</span></li><li><a href="https://news.google.com/rss/articles/CBMiYEFVX3lxTE8yLXFXdDN2NnR3a21xSHBnQnVKTUFSdjBWQ3NrdzFIamFCNXlaYkl5VGRsM2hRX19iQWJXQTBfTjBTRTE1R05QRjR4MnI5WFprbmpJOWthUjNiNWVxb21qYdIBb0FVX3lxTE1lZWZqc19OVWxfcTJpWkplTGxPdzlHY09tTS1wVUh0Mi1ndlVsSHc3eC1xbzhWSVIyaEJBWTU1eTRrbUxtZmhHbEk4bF9WX05jSzNZYk5NTnh4YmtnZGhoZTJLN0JmRGNPZ0toc0RCTQ?oc=5" target="_blank" rel="noopener">소비심리 석 달째 뒷걸음…집값 기대도 꺾여</a> <span class="src">토요경제</span></li><li><a href="https://news.google.com/rss/articles/CBMiYEFVX3lxTE5XTFFkNUxWbGhBaGZCUjlIdW9rdnhlWEsxdkk1eEg1N2tkYXk1RDFtYXZCNm9QanZQdGlhS0ZsTzlDVXBia3JKcmtvR3NZa2w1MFdHV1pFelNyYnN0dGlQNNIBeEFVX3lxTE1ReDlqeTFFTERMTnFmNmZpX0hxbjdqd3p3akx3ZnEwWTluUHFaUjdTRnc4aE12dWFWMFlQZmRlZ1I4eVpsZ1FhTTUzWHhENHJTcUZad1h2WXI1V091VEhjVUlaMWdVUmVYZjFpdDdmcGo1bXpXdHdHNw?oc=5" target="_blank" rel="noopener">이 대통령, '부동산 불법투기 대책회의' 주재…범정부 대응 강화 논의</a> <span class="src">뉴시스</span></li></ul></section><section class="blk"><h3>섹터</h3><ul class="hl"><li><a href="https://news.google.com/rss/articles/CBMiWkFVX3lxTFAwcHFOQkVES3NaUEd3N05Bc0UwOWwwR1ZoYVllUzFNMDhpU2VhaVZLUGdHaDBMVllocVB6cmR5SEswX0JaRVNDbEw4VVpvZzB4MjVITW1IZGlwZw?oc=5" target="_blank" rel="noopener">반도체주가 채워준 곳간으로 삼전닉스 샀다...'연말 큰손' 기관 뭘 샀나보니</a> <span class="src">한국경제</span></li><li><a href="https://news.google.com/rss/articles/CBMikgFBVV95cUxQNGw3Ujg4Sl9pY1VoSTRSNDZ5dzdsdWVnRGRHdks4Z3BrLUZsekRtZU9SemNlOGlKcXUyaUp2Ml9EY0swNXlRd1pVaWRwQ2tpUzZTQXdaVXozcHFtWDdPM2xoX0x0NC1hNnJnTC11UW1lQUxMeDVvNFM3eGQ0c0l1Z0NCa0dTSXhDZFUydE93Y1U5QQ?oc=5" target="_blank" rel="noopener">[2026 투자 결산] 미국주식·AI 반도체·금리·주가, 투자자가 반드시 알아야 할 12가지 Q&amp;A</a> <span class="src">네이버 프리미엄콘텐츠</span></li><li><a href="https://news.google.com/rss/articles/CBMigAFBVV95cUxNQVJCNk5KMjRaYXNOVUVhSlQzME96X0lULWpMc3Z5Z0pwa0NJalpTRFh0UEppbDBYZ19PWTZhemFoLWp4OFAwM3FMbFdZUWI5ZnpoM3JDd0NaUXAtcW0tLUVoUlBHSGhFUFAwa3BoTkVLWHBsMFowd2I4Qy1sOWVnRw?oc=5" target="_blank" rel="noopener">'산타랠리' 첫날 다우 0.9%↑…칩법 서명에 반도체 주춤[월스트리트in]</a> <span class="src">이데일리</span></li><li><a href="https://news.google.com/rss/articles/CBMickFVX3lxTE5pUEhNdTh0RlN3UVI1TWVQOElmZUJtWXVXX2c1bHNZVmVLYTRZWGpQc0NhSlJ3VzdkR2ZZNThJa05kSnJyYWhjSWRPQURKanZ3eG56LUZNbnhRRmRURUsxTXJER29PR213ei1zQ1JVNE1MQQ?oc=5" target="_blank" rel="noopener">[뉴욕 증시] 트럼프 반도체 규제 제동에 반도체주 반등...3대 지수 동반 상승</a> <span class="src">한양경제</span></li><li><a href="https://news.google.com/rss/articles/CBMia0FVX3lxTFB2dV9JYktaS2RiY0xEOVM4UG53VG4zaTV6NlZyS016dno2MHRLR3Nod0Z3WWF3enhiNmpQR0dUYlYyVmEzQ2lUcTFPZzNKMTdGaGtQTlRaamFSUUsyYldEM2dFbFNLcXdtd0F30gFvQVVfeXFMT180Sm9OTW92TUhjbkNtSHZRdGpUazdjUlpxdzB0eWVhb0laWkN2WU04RGUxc0tXT2RGelNGbTBUR2Z0Sjl0VWt2c1V3MGlmWUFEcXNlblR6bEJVemRDX2hoekk2cTI4SkRYY18ycUpZ?oc=5" target="_blank" rel="noopener">트럼프, 대중 반도체 수출통제법 제동…“반도체 주가 크게 떨어질 것”</a> <span class="src">뉴스로드</span></li><li><a href="https://news.google.com/rss/articles/CBMiYEFVX3lxTE1iZkwtN25tbDhjZGlPMnpOY3l3cG9BMjZXQ2lZUXFPcUs4X1ZmdHRqSHc5LWVwdWtOUl9tblZGTHRkVXN2eDVkNUZXbWZxY21SbUFQcnhiNUhTUlVVSDI0M9IBeEFVX3lxTFBlcUdfSWlaYjRkb3piTlZNWFVtdWNacVF4Nm4xRU5rUlRtSHpoWWVMX2NrTk1kdmxJMngwazNZYUs1VXgzUVlBd1VyRVE0a0V3cHUyNlNELWRFRUFnQVR5eEtZMHdVb2o4VVdzeWIyTzY5Mi1xZ2RDcQ?oc=5" target="_blank" rel="noopener">연말 증시 변동성 확대…AI 수요가 반도체 향방 가른다</a> <span class="src">뉴시스</span></li></ul></section><section class="blk"><h3>일정</h3><ul class="hl"><li><a href="https://news.google.com/rss/articles/CBMiU0FVX3lxTE05cDlLd0tPV2dxSTljci1EdlYzUGhmTXhTYk4wTmxtSjBINjc0WDAwcEpoNkxwcnZxd3k5b0paTDFNOU9kR1Y2NjRqUGpXN19MNC1R0gFYQVVfeXFMUGxCQmZuWUZPZWZLeENLd3NETUptWVUzTzg1Ri1iNmwtTmZJVWZPZGp3Smgya1ZTU0lKTUpnZzh1MUJhWXJ3Qmt5M01Nd2ZyWnhUWFAwUmlGVQ?oc=5" target="_blank" rel="noopener">[다음주 경제일정] 굿바이 2026·반갑다 2027…마무리와 시작의 한 주</a> <span class="src">SBS Biz</span></li><li><a href="https://news.google.com/rss/articles/CBMiWkFVX3lxTE5FT1JzdUZUZ25aNEJ1NTdpTG9aN0MxREVtNkEzMGp2OHotdTJuclZMYjlZNEFnaWdJTG83WXB5dXNUdlYwdzFOQVZxa1gyZk1QY2NNYTBONk1vZw?oc=5" target="_blank" rel="noopener">삼성전자·SK하이닉스 ‘50조 배당’…다음주 증시 돈의 흐름 바뀌나</a> <span class="src">경북매일</span></li><li><a href="https://news.google.com/rss/articles/CBMib0FVX3lxTFBGTzV3MldocU1GYmdzdElQWEYtc0dseDZ5SFVBSlc5SG5WNXZocjc5MDRSVmlTc19Nam5WUk9qQnJxTzBWUGhscS1LZ0RxcUNNWUdjalRsSG9sLTExMkJoWHhpdE5DY0plVnFrdkVFWQ?oc=5" target="_blank" rel="noopener">[주간증시분석] 외국인 1.9조원 팔고 기관 3.8조원 샀다…연말 증시 어디로</a> <span class="src">강릉뉴스</span></li><li><a href="https://news.google.com/rss/articles/CBMigwFBVV95cUxNNnFwUnJkUFhnZWppQ0k1WnV5ZWZidU9uUnNtZWdqVTFSY0djbmJyaHZUZ2FiZ1hsZmVtcm1ZMHVIcjZKMXFSdEE1aHhxWWNkUFV3QlRHaEo4OUxQNlRYRUhYZXlsQ1J3VDl5Zm1FWWJSS25tQ1p2NU5FcWluTThONTBUTQ?oc=5" target="_blank" rel="noopener">희토류 관련주 TOP 5 총 정리, 오늘 주가가 급등한 이유 (feat. 유니온머티리얼 주가)</a> <span class="src">네이버 프리미엄콘텐츠</span></li><li><a href="https://news.google.com/rss/articles/CBMigAFBVV95cUxNYWYwLUNRR0dZUVhSQ1BudTBERnBuNkhzS1B3MXlxd2h2T2RJWGFRZWkzY0thWnA2ZGlJaXNmXzRYYzJNMnZKbkl1UERLeXViR2Zab3hMb0tqR3l0ZllObmcwaEh0eXhMd1RaaDBOOEYzWm9rTFR5cGtvaEZJenRMZg?oc=5" target="_blank" rel="noopener">제논, 코스닥 데뷔 첫날 185%↑…올해 IPO 마감</a> <span class="src">이데일리</span></li><li><a href="https://news.google.com/rss/articles/CBMiaEFVX3lxTE9HMjA3enpydmpSMWpwVDdYUGVqRFB2VGlrd1ZqUEtqVUdLcjYwQTVzN1JlcVlYYThKOXlJeVo3ZmlOQlFqYWpTR3RoeC04TjFqVV8xcWFYd214UEhjMC1yQldxeDcyYWV3?oc=5" target="_blank" rel="noopener">제논, 코스닥 상장 첫날 공모가 대비 250% ↑…AI 플랫폼 사업 확대</a> <span class="src">테크월드</span></li></ul></section><section class="blk"><h3>시간외</h3><ul class="hl"><li><a href="https://news.google.com/rss/articles/CBMiW0FVX3lxTE96cUZZZElXTG1xQXRUcWtuMTkwM0czQmo3U3p3ellZdG1JLVhuQWhsdmFNXzlSRjQxSS0yX1pxcmlFdnFxbThuejhzSlBha1k1X19MQUpEMFA0Vm_SAWBBVV95cUxQY1hBZHUxZ2lYNi0xdFRlZFYzQnhlYWlULWRwNGMxZGZQUUJ5d0h0MjVIUzg0OThpNWxMVUg3NDVpeHpiSnNzb05ickpFLVotNkp4dmhsRzdPLWZkUnBna3g?oc=5" target="_blank" rel="noopener">DB증권, 애프터마켓서 15%대 급등</a> <span class="src">연합뉴스</span></li><li><a href="https://news.google.com/rss/articles/CBMiU0FVX3lxTFBGUjNpQTJGQ0UzX2thNFJuZ3ktNkJfNUNOUk9BRmVMeXdSUTR1MENpU3pfMmFLUW1NVmM4V0tHTGw4Vlp6OXM4N0dSMmxBNHh3ZDhz0gFYQVVfeXFMTmVwR2dScjFBZ0V3VUF3dDE4M25GWjZKdzVGVFdTLWw0NVBOb0dSYUxxeW9Dc091QXdGUzJZRTlpbzl0eGZrYW92dUtyV0NlbkpoZm4wSHRIcg?oc=5" target="_blank" rel="noopener">중국의 희토류 보복 우려, 국내 대체기업 급등 [애프터마켓 리뷰]</a> <span class="src">SBS Biz</span></li><li><a href="https://news.google.com/rss/articles/CBMiaEFVX3lxTE41N2dXTmRKbGRZa3RqQnpOZkQteEs3N2p1b1kxcU9RcFZmdHotelNHcHN2RTN5T3laS21uRGVKSHAzSVZlVENNbUVibkluZHRubmxwQmZGT2Jla0gxeVp3LUtTbjNpSzJu0gFuQVVfeXFMTTNGcHpvQThzQWNjTmdsR2ZsVGdjNWV3TVpMQkhCdkpGYk5MM3hEZjl2d0U5X3UzUjhUNmkzaV90MHNqM1Bza3BfeExnQXpjTlFRZzE3blpNR0RpVTVSaExjYjZxQWkxa2NpQ1NtS3c?oc=5" target="_blank" rel="noopener">[종목상담 주식민원처리반] 독일 머크社와 세포 이미징 자동화 제품 공급계약 '큐리오시스'</a> <span class="src">머니투데이</span></li><li><a href="https://news.google.com/rss/articles/CBMiXEFVX3lxTFBUUElhTm95eTJiVWNVS2EzWlQ0V1RmeV9paElRY3AxTm44akJqc1NDbXRja0ZtUUM1Rmt0ZmJrVXdzZ3p4MENmS0VKU0JXeGdWbzNVLTBqWUNZSjFZ?oc=5" target="_blank" rel="noopener">[특징주] 비에이치, 휴머노이드·폴더블폰 수혜 기대에 프리마켓서 17%대↑</a> <span class="src">뉴스핌</span></li><li><a href="https://news.google.com/rss/articles/CBMibEFVX3lxTE1EUUZ2d1I3a1NaM25PVmI0SjBpRGZwLTJSb2RWQXBPQlFYdzJkUFNXQ204cFhHZ0V1RkZkUXNQdFRTR3ZTcWZSUWpJUFl0YUI4OG9lQXJ3NnRjUWh3cDlHZXlzTngxXzFabmJQQg?oc=5" target="_blank" rel="noopener">[특징주] 아이빔테크놀로지, AI 생체영상 플랫폼 개발 호재로 급등</a> <span class="src">바이오타임즈</span></li><li><a href="https://news.google.com/rss/articles/CBMibEFVX3lxTE1EdW53TEFmUmlUWTFwLWNYV3EycnE4NU9PWXM3eGdpQndjVHRaX0FqR3RDYjR2cmpNNkVKc2I5RE1VTHh6elNic0FhMVV2UnJpTE5nbmVQNGlocTI2RkxDX2FFV1ZsaEpHYzNsZg?oc=5" target="_blank" rel="noopener">[특징주] 진흥기업, 효성중공업 경영권 매각 본격화에 이틀 연속 강세...10%대 급등</a> <span class="src">와이드경제</span></li></ul></section><section class="blk"><h3>종목</h3><ul class="hl"><li><a href="https://news.google.com/rss/articles/CBMigwFBVV95cUxNdlNCVGJMRDdaVmpPS0lvazRsV2p4eExaM2h4a2VpYW9hc1F2a3RKb2t2TEttblhkc3ZNM1FKZHlncVpNSHFLVVJxYjJzRGRoMng4RGRZQkhTelY0UFJETDVqclh1aWdETDE4YUlsLUx6VzZ4Ti1zWldDMWdGb3VGSFQxNA?oc=5" target="_blank" rel="noopener">빈 틈 없던 미래에셋도 뚫렸다…상장사면 다 겨누는 행동주의펀드</a> <span class="src">인베스트조선</span></li><li><a href="https://news.google.com/rss/articles/CBMiakFVX3lxTFBDTDNHdnRuaE5iVWNKcjh5aHpxX2txWGRYVVdNcUItOUtHelRBdVYxM0ViNW1uUGFPZmczZldFS2ZjNGp6QmJEMDV2aUJoRWNHT0hoYUhnMUpRZ2ctV0wxbV9EVHlJcEhiSkE?oc=5" target="_blank" rel="noopener">[특징주] 외국인 화신정공·기관 삼성전자 순매수…아주IB투자 동반 매수</a> <span class="src">뉴스티앤티</span></li><li><a href="https://news.google.com/rss/articles/CBMic0FVX3lxTE0zTEJiRk82UURhYnZLSjRONlMtM2hqcTJFUUhaTXN0YnhmN2VPcDBSc21XUGlEbXBzeWUzY3lIN3BBNUxSdlFfSjRDRmJMd3k2bHZSSDNKdEptb1lGTFpmYk9CZElKbWM2UmR1YVVSVG5meG_SAXdBVV95cUxOWmFpcmIzVmljTUJKeEY5N3BMTFFnWHF6OFp4TWM3VF9XbDVEcmRXTVZnWlVYcUwxNDBjcDhPTU1IdWU2U1JFNGlVR0N5dFVWekFPZnM4NFNWVHdNT1B1VXcwT0l3QkJzUnBSSVV1WTJtOGJqcW1QUQ?oc=5" target="_blank" rel="noopener">[주간 거래소 외국인] 삼성전자·SK하이닉스 팔았다…LG씨엔에스·셀트리온·현대차는 집중 매수</a> <span class="src">핀포인트뉴스</span></li><li><a href="https://news.google.com/rss/articles/CBMiS0FVX3lxTE5XOS10cnQwZHpUUHo1MHhnSFAxdlU2SS1na3hnRVpIUGVqWDlOTnE1blBMNzU1dEZzdjlmQWZsc2RLTklzSkNPeDFmTQ?oc=5" target="_blank" rel="noopener">동방메디컬글로벌, 인도네시아 희망의 집과 함께 행복과 감동을 선사하다</a> <span class="src">VOI.ID</span></li><li><a href="https://news.google.com/rss/articles/CBMibkFVX3lxTE92aHo5RUg3bFpmUE9hUGpOeVFUSGJUdTRDZEMxdEgxaWx1SG1kSTkzMVQzZzNBaDUyVTdMbUN0U2FpY0pUSG93ZmtFVGVhbzFFUTctOFhKZjA5cGYxX1hSei1IWVJ2SmpuV3ZGQUNB?oc=5" target="_blank" rel="noopener">화장품신문 (Beautynury.com) :: [기업분석] 뷰티기업 3Q 누적 타사품 유통매출 19.6% 증가</a> <span class="src">뷰티누리</span></li><li><a href="https://news.google.com/rss/articles/CBMic0FVX3lxTE1qdXF3ZXFDNXJmMGhyNWFpd1RoZmZGbF9uc3RHNXRvSjB2RkpieFhVelk0Nnd3Qk1rVkNMVHZoRHBDZE9mazIwTTktaC0ya29qRnMwaXQyTUJrTzh0S0NfTjg0WXEwck9qNEdPYWZpckFEeXfSAXdBVV95cUxQVUVHY1E2V3Z0VkIwZGZKcl9GTDJhUm9WSXdtNkhRZm85dl8tQmNPbnF1Vl90eE5Wc2VpenllbFRtU2VQb3RmTUV3NUJCV2huTjhUUDNxLXo5Z3dHc3pTQWNkUUVaUUpFMXhuU1ktVldIRlhjRnNLRQ?oc=5" target="_blank" rel="noopener">의료기기株 1조원 회전...고령화 배당·실적 장세냐 AI 실망 매물 소화냐</a> <span class="src">핀포인트뉴스</span></li></ul></section>
+
+  <h2 id="study">공부 노트</h2>
+  
+  <div class="study"><b><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21.42 10.922a1 1 0 0 0-.019-1.838L12.83 5.18a2 2 0 0 0-1.66 0L2.6 9.08a1 1 0 0 0 0 1.832l8.57 3.908a2 2 0 0 0 1.66 0z" /><path d="M22 10v6" /><path d="M6 12.5V16a6 3 0 0 0 12 0v-3.5" /></svg> 주식 공부 30일 전략 · 24일차 / 30 — 분산과 포트폴리오</b><p class="muted">5주차 나만의 매매 원칙 · 목표: 한 섹터에 내 운명을 걸지 않기</p><ul><li>섹터 분산: 서로 다르게 움직이는 섹터 섞기</li><li>현금도 하나의 종목이다</li><li>종목 수는 관리 가능한 만큼만 (초보는 3~5개)</li></ul><div class="guide"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20h9" /><path d="M16.376 3.622a1 1 0 0 1 3.002 3.002L7.368 18.635a2 2 0 0 1-.855.506l-2.872.838a.5.5 0 0 1-.62-.62l.838-2.872a2 2 0 0 1 .506-.854z" /><path d="m15 5 3 3" /></svg> <b>오늘의 실습</b> 보고서의 9개 섹터 중 서로 성격이 다른 3개를 골라 이유를 적어 보세요.</div><a href="https://astrosy1004.github.io/class-hub/stock-morning/#study">30일 전체 계획 보기 →</a></div>
+</main>
+<footer class="wrap">
+  <b>데이터 출처</b> 종목 등락률·거래대금: Yahoo Finance 일봉(KRX 정규장 종가) 기반 자체 계산, 거래대금은 (고가+저가+종가)/3 × 거래량 추정 (전체 2667개 중 6개 수집 실패) · 수급·등락 종목 수: 네이버 증권 · 애프터마켓: 네이버 증권 통합 시세와 정규장 종가 비교 · 해외: Yahoo Finance · 뉴스: Google 뉴스 검색 · 해설: AI 자동 작성(입력 데이터와 뉴스 제목만 근거)<br>
+  이 리포트는 공부용 시장 정리이며 특정 종목의 매수·매도 권유가 아닙니다. 투자 판단과 책임은 본인에게 있습니다.
+</footer>
+<script>
+(function(){var k='stockMorningTheme',b=document.getElementById('theme'),s=null;try{s=localStorage.getItem(k)}catch(e){}
+if(s)document.documentElement.setAttribute('data-theme',s);
+var SUN="<svg class=\"ic\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><circle cx=\"12\" cy=\"12\" r=\"4\" /><path d=\"M12 2v2\" /><path d=\"M12 20v2\" /><path d=\"m4.93 4.93 1.41 1.41\" /><path d=\"m17.66 17.66 1.41 1.41\" /><path d=\"M2 12h2\" /><path d=\"M20 12h2\" /><path d=\"m6.34 17.66-1.41 1.41\" /><path d=\"m19.07 4.93-1.41 1.41\" /></svg>",MOON="<svg class=\"ic\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z\" /></svg>";function f(){b.innerHTML=document.documentElement.getAttribute('data-theme')==='dark'?SUN:MOON}
+b.addEventListener('click',function(){var n=document.documentElement.getAttribute('data-theme')==='dark'?'light':'dark';document.documentElement.setAttribute('data-theme',n);try{localStorage.setItem(k,n)}catch(e){}f()});f()})();
+</script>
+</body>
+</html>
