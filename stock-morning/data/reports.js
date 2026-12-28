@@ -1,6 +1,14 @@
 // 자동 생성 파일 — daily.js 가 매일 갱신합니다.
 var REPORTS = [
  {
+  "date": "2026-12-28",
+  "headline": "전일 시장 정리",
+  "kospi": -2.05,
+  "kosdaq": 0.06,
+  "points": [],
+  "tags": []
+ },
+ {
   "date": "2026-12-24",
   "headline": "전일 시장 정리",
   "kospi": 0.44,
